@@ -3847,7 +3847,16 @@
       "nClass": "Jw",
       "sts": 20794,
       "aliases": [
-        "2b8b6d02"
+        "2b8b6d02",
+        "98ec7f09"
+      ]
+    },
+    "52c0e80e": {
+      "sig": "Ae(17,8744,INPUT)",
+      "nClass": "op",
+      "sts": 20795,
+      "aliases": [
+        "d158f5dd"
       ]
     },
     "74fd5f76": {
