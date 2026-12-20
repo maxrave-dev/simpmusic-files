@@ -3898,6 +3898,14 @@
       "aliases": [
         "8c7d78be"
       ]
+    },
+    "32ecd6ef": {
+      "sig": "Eu(1,1941,INPUT)",
+      "nClass": "qL",
+      "sts": 20802,
+      "aliases": [
+        "ae204376"
+      ]
     }
   }
 }
